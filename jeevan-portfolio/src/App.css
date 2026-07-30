@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Color Palette */
+  --primary: #2563EB;
+  --secondary: #7C3AED;
+  --accent: #06B6D4;
+  --bg: #FFFFFF;
+  --bg-secondary: #F3F4F6;
+  --text: #1F2937;
+  --text-light: #4B5563;
+  --nav-bg: rgba(255, 255, 255, 0.8);
+  --border: #E5E7EB;
+}
+
+[data-theme='dark'] {
+  --primary: #3B82F6;
+  --secondary: #8B5CF6;
+  --accent: #22D3EE;
+  --bg: #0F172A;
+  --bg-secondary: #1E293B;
+  --text: #F9FAFB;
+  --text-light: #D1D5DB;
+  --nav-bg: rgba(15, 23, 42, 0.8);
+  --border: #334155;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+/* Scroll Progress Bar */
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+  transform-origin: 0%;
+  z-index: 1000;
+}
+
+/* Utility Classes */
+.section {
+  padding: 100px 10%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  text-align: center;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Loading Screen */
+.loader-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg);
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--primary);
+}
